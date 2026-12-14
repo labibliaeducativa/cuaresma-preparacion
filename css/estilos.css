@@ -1,0 +1,572 @@
+:root {
+  --morado-profundo: #352D43;
+  --morado-oscuro: #241E2E;
+  --marfil: #F1EBDD;
+  --marfil-claro: #FAF7F0;
+  --dorado: #B89A61;
+  --dorado-suave: #D4BE92;
+  --vino: #713F43;
+  --verde: #65766B;
+  --rosado-laetare: #9C5A6D;
+  --texto-oscuro: #26212E;
+  --texto-medio: #4E4659;
+  --blanco: #FFFFFF;
+  --sombra-suave: 0 6px 20px rgba(53, 45, 67, 0.10);
+  --radio: 12px;
+  --transicion: 0.25s ease;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background-color: var(--marfil);
+  color: var(--texto-oscuro);
+  line-height: 1.65;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+h1, h2, h3, .hero-titulo, .marca-titulo {
+  font-family: Georgia, 'Times New Roman', serif;
+  line-height: 1.25;
+}
+
+.contenedor {
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+main {
+  flex: 1;
+}
+
+.encabezado {
+  background-color: var(--morado-profundo);
+  color: var(--marfil);
+  border-bottom: 2px solid var(--dorado);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.encabezado-contenido {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 70px;
+  gap: 1rem;
+}
+
+.marca {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  text-decoration: none;
+  color: var(--marfil);
+}
+
+.marca-cruz {
+  font-size: 1.6rem;
+  color: var(--dorado);
+}
+
+.marca-textos {
+  display: flex;
+  flex-direction: column;
+}
+
+.marca-titulo {
+  font-size: 0.95rem;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+  color: var(--blanco);
+}
+
+.marca-subtitulo {
+  font-size: 0.78rem;
+  color: var(--dorado-suave);
+}
+
+.nav-principal {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.nav-enlace {
+  background: transparent;
+  border: 1px solid transparent;
+  color: var(--marfil);
+  padding: 0.5rem 0.9rem;
+  border-radius: 8px;
+  font-size: 0.92rem;
+  cursor: pointer;
+  transition: var(--transicion);
+}
+
+.nav-enlace:hover,
+.nav-enlace.activo {
+  background-color: rgba(184, 154, 97, 0.18);
+  border-color: var(--dorado);
+  color: var(--blanco);
+}
+
+.btn-menu-movil {
+  display: none;
+  background: none;
+  border: 1px solid var(--dorado);
+  color: var(--marfil);
+  font-size: 1.35rem;
+  padding: 0.3rem 0.65rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.vista {
+  display: none;
+  animation: aparecer 0.3s ease;
+}
+
+.vista.activa {
+  display: block;
+}
+
+@keyframes aparecer {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.hero {
+  position: relative;
+  background: linear-gradient(155deg, var(--morado-oscuro) 0%, var(--morado-profundo) 55%, var(--vino) 100%);
+  color: var(--marfil);
+  padding: 4.5rem 0 5rem;
+  text-align: center;
+  border-bottom: 4px solid var(--dorado);
+}
+
+.hero-contenido {
+  max-width: 780px;
+}
+
+.etiqueta-liturgica {
+  display: inline-block;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  font-size: 0.8rem;
+  color: var(--dorado-suave);
+  border: 1px solid rgba(184, 154, 97, 0.5);
+  padding: 0.3rem 0.85rem;
+  border-radius: 999px;
+  margin-bottom: 1.25rem;
+}
+
+.hero-titulo {
+  font-size: clamp(2rem, 4.5vw, 3.1rem);
+  color: var(--blanco);
+  margin-bottom: 0.75rem;
+  letter-spacing: 0.5px;
+}
+
+.hero-lema {
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-size: clamp(1.15rem, 2.5vw, 1.45rem);
+  color: var(--dorado-suave);
+  margin-bottom: 1.5rem;
+}
+
+.hero-intro {
+  font-size: 1.05rem;
+  color: var(--marfil);
+  max-width: 660px;
+  margin: 0 auto;
+  opacity: 0.95;
+}
+.seccion-momentos {
+  padding: 3.5rem 1.25rem 4.5rem;
+}
+
+.seccion-cabecera {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.seccion-cabecera h2 {
+  color: var(--morado-profundo);
+  font-size: 1.85rem;
+  margin-bottom: 0.4rem;
+}
+
+.seccion-cabecera p {
+  color: var(--texto-medio);
+}
+
+.grid-momentos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+  gap: 2rem;
+}
+
+.tarjeta-momento {
+  background-color: var(--marfil-claro);
+  border-radius: var(--radio);
+  overflow: hidden;
+  box-shadow: var(--sombra-suave);
+  border: 1px solid rgba(184, 154, 97, 0.35);
+  display: flex;
+  flex-direction: column;
+  transition: transform var(--transicion), box-shadow var(--transicion);
+}
+
+.tarjeta-momento:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(53, 45, 67, 0.16);
+}
+
+.placeholder-arte {
+  height: 170px;
+  display: flex;
+  align-items: flex-end;
+  padding: 1rem 1.25rem;
+  color: var(--blanco);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.arte-cuaresma {
+  background: linear-gradient(135deg, var(--morado-profundo), #524566);
+  border-bottom: 3px solid var(--dorado);
+}
+
+.arte-pascua {
+  background: linear-gradient(135deg, var(--vino), var(--dorado));
+  border-bottom: 3px solid var(--morado-profundo);
+}
+
+.tarjeta-cuerpo {
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.badge-etapa {
+  align-self: flex-start;
+  background-color: var(--morado-profundo);
+  color: var(--dorado-suave);
+  font-size: 0.75rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 0.25rem 0.65rem;
+  border-radius: 4px;
+  margin-bottom: 0.75rem;
+}
+
+.badge-vino {
+  background-color: var(--vino);
+  color: var(--marfil-claro);
+}
+
+.tarjeta-cuerpo h3 {
+  font-size: 1.4rem;
+  color: var(--morado-profundo);
+  margin-bottom: 0.75rem;
+}
+
+.tarjeta-cuerpo p {
+  color: var(--texto-medio);
+  margin-bottom: 1.5rem;
+  flex: 1;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.8rem 1.4rem;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.92rem;
+  letter-spacing: 0.4px;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: var(--transicion);
+}
+
+.btn-primario {
+  background-color: var(--morado-profundo);
+  color: var(--blanco);
+}
+
+.btn-primario:hover {
+  background-color: var(--morado-oscuro);
+}
+
+.btn-vino {
+  background-color: var(--vino);
+  color: var(--blanco);
+}
+
+.btn-vino:hover {
+  background-color: #592F33;
+}
+
+.btn-dorado {
+  background-color: var(--dorado);
+  color: var(--morado-oscuro);
+}
+
+.btn-dorado:hover {
+  background-color: #A5874E;
+}
+
+.btn-contorno {
+  background-color: transparent;
+  border-color: var(--morado-profundo);
+  color: var(--morado-profundo);
+}
+
+.btn-contorno:hover {
+  background-color: var(--morado-profundo);
+  color: var(--blanco);
+}
+.banner-momento {
+  padding: 2.75rem 0;
+  color: var(--marfil);
+  border-bottom: 3px solid var(--dorado);
+}
+
+.banner-m1 {
+  background-color: var(--morado-profundo);
+}
+
+.banner-m2 {
+  background: linear-gradient(135deg, var(--vino) 0%, var(--morado-profundo) 100%);
+}
+
+.btn-volver {
+  background: none;
+  border: none;
+  color: var(--dorado-suave);
+  font-size: 0.92rem;
+  cursor: pointer;
+  margin-bottom: 0.85rem;
+  display: inline-block;
+}
+
+.btn-volver:hover {
+  text-decoration: underline;
+}
+
+.etiqueta-fechas {
+  display: block;
+  font-size: 0.88rem;
+  color: var(--dorado-suave);
+  margin-bottom: 0.35rem;
+}
+
+.banner-momento h1 {
+  font-size: clamp(1.65rem, 3.5vw, 2.3rem);
+  color: var(--blanco);
+  margin-bottom: 0.5rem;
+}
+
+.contenido-momento {
+  padding: 2.5rem 1.25rem 4rem;
+}
+
+.destacado-viacrucis {
+  background-color: var(--morado-oscuro);
+  color: var(--marfil);
+  border-left: 6px solid var(--dorado);
+  border-radius: var(--radio);
+  padding: 1.75rem;
+  margin-bottom: 2.75rem;
+  box-shadow: var(--sombra-suave);
+}
+
+.etiqueta-libre {
+  display: inline-block;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--dorado);
+  margin-bottom: 0.4rem;
+}
+
+.destacado-viacrucis h2 {
+  color: var(--blanco);
+  margin-bottom: 0.5rem;
+}
+
+.destacado-viacrucis p {
+  margin-bottom: 1.25rem;
+  max-width: 720px;
+}
+
+.viacrucis-acciones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+}
+
+.destacado-viacrucis .btn-contorno {
+  border-color: var(--dorado);
+  color: var(--dorado-suave);
+}
+
+.destacado-viacrucis .btn-contorno:hover {
+  background-color: var(--dorado);
+  color: var(--morado-oscuro);
+}
+
+.bloque-tematico {
+  margin-bottom: 2.75rem;
+}
+
+.titulo-bloque {
+  font-size: 1.35rem;
+  color: var(--morado-profundo);
+  border-bottom: 2px solid rgba(184, 154, 97, 0.45);
+  padding-bottom: 0.45rem;
+  margin-bottom: 1.35rem;
+}
+
+.grid-tarjetas {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  gap: 1.25rem;
+}
+
+.card-celebracion {
+  background-color: var(--marfil-claro);
+  border: 1px solid rgba(53, 45, 67, 0.14);
+  border-top: 4px solid var(--morado-profundo);
+  border-radius: 10px;
+  padding: 1.35rem;
+  cursor: pointer;
+  transition: var(--transicion);
+  display: flex;
+  flex-direction: column;
+}
+
+.card-celebracion:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--sombra-suave);
+}
+
+.card-domingo {
+  border-top-width: 5px;
+  border-top-color: var(--dorado);
+  background-color: var(--blanco);
+}
+
+.card-laetare {
+  border-top-color: var(--rosado-laetare);
+}
+
+.card-triduo {
+  border-top-color: var(--vino);
+}
+
+.card-resurreccion {
+  border-top-color: var(--dorado);
+  background: linear-gradient(to bottom, #FFFDF7, var(--blanco));
+}
+
+.card-fecha {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--vino);
+  margin-bottom: 0.35rem;
+}
+
+.card-celebracion h3 {
+  font-size: 1.15rem;
+  color: var(--morado-profundo);
+  margin-bottom: 0.5rem;
+}
+
+.card-celebracion p {
+  font-size: 0.92rem;
+  color: var(--texto-medio);
+  flex: 1;
+  margin-bottom: 0.9rem;
+}
+
+.card-link {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--morado-profundo);
+}
+
+.barra-transicion {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(53, 45, 67, 0.15);
+}
+
+.pie-pagina {
+  background-color: var(--morado-oscuro);
+  color: var(--marfil);
+  text-align: center;
+  padding: 1.75rem 1rem;
+  border-top: 2px solid var(--dorado);
+}
+
+.pie-titulo {
+  font-family: Georgia, serif;
+  font-size: 0.95rem;
+  color: var(--dorado-suave);
+  margin-bottom: 0.25rem;
+}
+
+.pie-sub {
+  font-size: 0.82rem;
+  opacity: 0.85;
+}
+
+@media (max-width: 768px) {
+  .btn-menu-movil {
+    display: block;
+  }
+
+  .nav-principal {
+    display: none;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    right: 0;
+    background-color: var(--morado-oscuro);
+    flex-direction: column;
+    padding: 1rem;
+    border-bottom: 2px solid var(--dorado);
+  }
+
+  .nav-principal.abierto {
+    display: flex;
+  }
+
+  .nav-enlace {
+    text-align: left;
+    width: 100%;
+  }
+}
