@@ -490,11 +490,37 @@ main {
 .card-triduo {
   border-top-color: var(--vino);
 }
-
 .card-resurreccion {
-  border-top-color: var(--dorado);
-  background: linear-gradient(to bottom, #FFFDF7, var(--blanco));
+  border: 2px solid var(--dorado);
+  border-top-width: 6px;
+  background: linear-gradient(145deg, #FFFDF6 0%, #F7EED6 55%, #EFE0B9 100%);
+  box-shadow: 0 8px 24px rgba(184, 154, 97, 0.28);
+  position: relative;
 }
+
+.card-resurreccion::after {
+  content: "✦ ALELUYA · PASCUA ✦";
+  display: inline-block;
+  margin-top: 0.75rem;
+  font-size: 0.72rem;
+  font-weight: bold;
+  letter-spacing: 1.2px;
+  color: var(--morado-oscuro);
+  background-color: var(--dorado);
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  align-self: flex-start;
+}
+
+.card-resurreccion .card-fecha {
+  color: #8C6D2E;
+}
+
+.card-resurreccion .card-link {
+  color: var(--vino);
+  font-weight: 700;
+}
+
 
 .card-fecha {
   font-size: 0.8rem;
