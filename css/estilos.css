@@ -576,4 +576,11 @@ main {
     text-align: left;
     width: 100%;
   }
+    .banner-m2 {
+    background-color: var(--morado-oscuro);
+    background-size: 100% auto;
+    background-position: center top;
+    padding: 3.2rem 0 2.5rem;
+    }
+  
 }
