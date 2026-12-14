@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Del Desierto a la Resurrección - Cuaresma y Semana Santa 2027. Un camino de conversión, encuentro y esperanza.">
+  <meta name="theme-color" content="#352D43">
+  <title>Del Desierto a la Resurrección | Cuaresma y Semana Santa 2027</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <header class="encabezado" id="encabezado-principal">
+    <div class="contenedor encabezado-contenido">
+      <a href="#portada" class="marca" data-vista="portada" aria-label="Volver a la portada">
+        <span class="marca-cruz" aria-hidden="true">✝</span>
+        <div class="marca-textos">
+          <span class="marca-titulo">DEL DESIERTO A LA RESURRECCIÓN</span>
+          <span class="marca-subtitulo">Cuaresma y Semana Santa 2027</span>
+        </div>
+      </a>
+
+      <button class="btn-menu-movil" id="btn-menu-movil" aria-label="Abrir menú de navegación" aria-expanded="false">
+        ☰
+      </button>
+
+      <nav class="nav-principal" id="nav-principal" aria-label="Navegación principal">
+        <button class="nav-enlace activo" data-vista="portada">Inicio</button>
+        <button class="nav-enlace" data-vista="momento1">1. El Camino de la Cuaresma</button>
+        <button class="nav-enlace" data-vista="momento2">2. Semana Santa y Pascua</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenedor-vistas">
+
+    <section id="vista-portada" class="vista activa" aria-labelledby="titulo-hero">
+      <div class="hero">
+        <div class="contenedor hero-contenido">
+          <p class="etiqueta-liturgica">Itinerario Católico · Venezuela 2027</p>
+          <h1 id="titulo-hero" class="hero-titulo">DEL DESIERTO A LA RESURRECCIÓN</h1>
+          <p class="hero-lema">Un camino de conversión, encuentro y esperanza</p>
+          <p class="hero-intro">
+            «La Cuaresma nos invita a volver a Dios, escuchar su Palabra y transformar nuestra vida. 
+            A través de este camino acompañaremos a Jesús desde el desierto hasta Jerusalén, 
+            desde la cruz hasta la alegría de la Resurrección».
+          </p>
+        </div>
+      </div>
+
+      <div class="contenedor seccion-momentos">
+        <header class="seccion-cabecera">
+          <h2>Dos Grandes Momentos del Itinerario</h2>
+          <p>Selecciona la etapa del camino espiritual y litúrgico que deseas recorrer</p>
+        </header>
+
+        <div class="grid-momentos">
+          <article class="tarjeta-momento tarjeta-cuaresma">
+            <div class="tarjeta-imagen-marco">
+              <div class="placeholder-arte arte-cuaresma" role="img" aria-label="Camino en el desierto hacia la cruz">
+                <span>10 de febrero – 19 de marzo de 2027</span>
+              </div>
+            </div>
+            <div class="tarjeta-cuerpo">
+              <span class="badge-etapa">Momento 1</span>
+              <h3>EL CAMINO DE LA CUARESMA</h3>
+              <p>«Un tiempo para la conversión, la oración, la escucha de la Palabra y la preparación del corazón».</p>
+              <button class="btn btn-primario" data-vista="momento1">
+                COMENZAR LA CUARESMA
+              </button>
+            </div>
+          </article>
+
+          <article class="tarjeta-momento tarjeta-pascua">
+            <div class="tarjeta-imagen-marco">
+              <div class="placeholder-arte arte-pascua" role="img" aria-label="Jerusalén, cruz y luz de la Resurrección">
+                <span>21 de marzo – 28 de marzo de 2027</span>
+              </div>
+            </div>
+            <div class="tarjeta-cuerpo">
+              <span class="badge-etapa badge-vino">Momento 2</span>
+              <h3>SEMANA SANTA Y PASCUA</h3>
+              <p>«Acompañemos a Jesús en su Pasión, muerte y Resurrección».</p>
+              <button class="btn btn-vino" data-vista="momento2">
+                ENTRAR EN SEMANA SANTA
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="vista-momento1" class="vista" aria-labelledby="titulo-m1">
+      <div class="banner-momento banner-m1">
+        <div class="contenedor">
+          <button class="btn-volver" data-vista="portada">← Volver a la portada</button>
+          <span class="etiqueta-fechas">Miércoles 10 de febrero al viernes 19 de marzo de 2027</span>
+          <h1 id="titulo-m1">Momento 1: El Camino de la Cuaresma</h1>
+          <p>Cuarenta días de preparación espiritual, escucha de la Palabra y conversión hacia la Pascua.</p>
+        </div>
+      </div>
+
+      <div class="contenedor contenido-momento">
+        <aside class="destacado-viacrucis" aria-label="Acceso libre al Santo Viacrucis">
+          <div class="viacrucis-info">
+            <span class="etiqueta-libre">Recurso Permanente · Acceso Libre</span>
+            <h2>EL SANTO VIACRUCIS</h2>
+            <p>Acompañemos a Jesús en el camino de la cruz. Recorre libremente las 15 estaciones cualquier día, culminando en la Resurrección.</p>
+            <div class="viacrucis-acciones">
+              <button class="btn btn-dorado" data-vista="viacrucis" data-accion="comenzar">COMENZAR EL VIACRUCIS</button>
+              <button class="btn btn-contorno" data-vista="viacrucis" data-accion="indice">VER LAS 15 ESTACIONES</button>
+            </div>
+          </div>
+        </aside>
+
+        <div class="bloque-tematico">
+          <h2 class="titulo-bloque">A. Inicio del Camino</h2>
+          <div class="grid-tarjetas">
+            <article class="card-celebracion card-destacada" data-detalle="ceniza">
+              <span class="card-fecha">Miércoles 10 de febrero</span>
+              <h3>Miércoles de Ceniza</h3>
+              <p>Apertura de la Cuaresma: ayuno, oración, limosna y el llamado a la conversión.</p>
+              <span class="card-link">Explorar celebración →</span>
+            </article>
+          </div>
+        </div>
+
+        <div class="bloque-tematico">
+          <h2 class="titulo-bloque">B. Los Cinco Domingos de Cuaresma (Ciclo A)</h2>
+          <div class="grid-tarjetas">
+            <article class="card-celebracion card-domingo" data-detalle="domingo1">
+              <span class="card-fecha">14 de febrero · Morado</span>
+              <h3>I Domingo de Cuaresma</h3>
+              <p>Las tentaciones de Jesús en el desierto.</p>
+              <span class="card-link">Abrir domingo →</span>
+            </article>
+
+            <article class="card-celebracion card-domingo" data-detalle="domingo2">
+              <span class="card-fecha">21 de febrero · Morado</span>
+              <h3>II Domingo de Cuaresma</h3>
+              <p>La Transfiguración del Señor en el monte.</p>
+              <span class="card-link">Abrir domingo →</span>
+            </article>
+
+            <article class="card-celebracion card-domingo" data-detalle="domingo3">
+              <span class="card-fecha">28 de febrero · Morado</span>
+              <h3>III Domingo de Cuaresma</h3>
+              <p>Jesús y la mujer samaritana junto al pozo.</p>
+              <span class="card-link">Abrir domingo →</span>
+            </article>
+
+            <article class="card-celebracion card-domingo card-laetare" data-detalle="domingo4">
+              <span class="card-fecha">7 de marzo · Domingo Laetare (Rosado)</span>
+              <h3>IV Domingo de Cuaresma</h3>
+              <p>La curación del ciego de nacimiento y la luz de la fe.</p>
+              <span class="card-link">Abrir domingo →</span>
+            </article>
+
+            <article class="card-celebracion card-domingo" data-detalle="domingo5">
+              <span class="card-fecha">14 de marzo · Morado</span>
+              <h3>V Domingo de Cuaresma</h3>
+              <p>La resurrección de Lázaro: Cristo, Resurrección y Vida.</p>
+              <span class="card-link">Abrir domingo →</span>
+            </article>
+          </div>
+        </div>
+
+        <div class="bloque-tematico">
+          <h2 class="titulo-bloque">C. Formación y Cierre del Tiempo Cuaresmal</h2>
+          <div class="grid-tarjetas">
+            <article class="card-celebracion" data-detalle="preparacion">
+              <span class="card-fecha">Acompañamiento continuo</span>
+              <h3>Preparación y Acompañamiento Cuaresmal</h3>
+              <p>Oración, ayuno, caridad, reconciliación y obras de misericordia.</p>
+              <span class="card-link">Ver temas formativos →</span>
+            </article>
+
+            <article class="card-celebracion card-mariana" data-detalle="viernes-concilio">
+              <span class="card-fecha">Viernes 19 de marzo · Tradición Venezolana</span>
+              <h3>Viernes de Concilio</h3>
+              <p>María ante el misterio de la Pasión y Nuestra Señora de los Dolores.</p>
+              <span class="card-link">Explorar cierre →</span>
+            </article>
+          </div>
+        </div>
+
+        <div class="barra-transicion">
+          <button class="btn btn-contorno" data-vista="portada">← Portada</button>
+          <button class="btn btn-vino" data-vista="momento2">Ir al Momento 2: Semana Santa →</button>
+        </div>
+      </div>
+    </section>
+        <section id="vista-momento2" class="vista" aria-labelledby="titulo-m2">
+      <div class="banner-momento banner-m2">
+        <div class="contenedor">
+          <button class="btn-volver" data-vista="portada">← Volver a la portada</button>
+          <span class="etiqueta-fechas">Domingo 21 al domingo 28 de marzo de 2027</span>
+          <h1 id="titulo-m2">Momento 2: Semana Santa y Pascua</h1>
+          <p>Desde la entrada mesiánica en Jerusalén hasta el Triduo Pascual y la alegría de la Resurrección.</p>
+        </div>
+      </div>
+
+      <div class="contenedor contenido-momento">
+        <div class="bloque-tematico">
+          <h2 class="titulo-bloque">Días Santos (21 – 24 de marzo)</h2>
+          <div class="grid-tarjetas">
+            <article class="card-celebracion card-destacada" data-detalle="ramos">
+              <span class="card-fecha">Domingo 21 de marzo · Rojo</span>
+              <h3>A. Domingo de Ramos</h3>
+              <p>Entrada mesiánica en Jerusalén y proclamación de la Pasión del Señor.</p>
+              <span class="card-link">Explorar día →</span>
+            </article>
+
+            <article class="card-celebracion" data-detalle="lunes-santo">
+              <span class="card-fecha">Lunes 22 de marzo · Morado</span>
+              <h3>B. Lunes Santo</h3>
+              <p>La unción de Jesús en Betania: entrega y generosidad.</p>
+              <span class="card-link">Explorar día →</span>
+            </article>
+
+            <article class="card-celebracion" data-detalle="martes-santo">
+              <span class="card-fecha">Martes 23 de marzo · Morado</span>
+              <h3>C. Martes Santo</h3>
+              <p>Jesús anuncia la traición de Judas y la negación de Pedro.</p>
+              <span class="card-link">Explorar día →</span>
+            </article>
+
+            <article class="card-celebracion" data-detalle="miercoles-santo">
+              <span class="card-fecha">Miércoles 24 de marzo · Morado</span>
+              <h3>D. Miércoles Santo</h3>
+              <p>La entrega de Jesús y preparación inmediata para el Triduo.</p>
+              <span class="card-link">Explorar día →</span>
+            </article>
+          </div>
+        </div>
+
+        <div class="bloque-tematico">
+          <h2 class="titulo-bloque">Sagrado Triduo Pascual y Domingo de Resurrección</h2>
+          <div class="grid-tarjetas">
+            <article class="card-celebracion card-triduo" data-detalle="jueves-santo">
+              <span class="card-fecha">Jueves 25 de marzo · Blanco</span>
+              <h3>E. Jueves Santo</h3>
+              <p>Cena del Señor, lavatorio de los pies y tradiciones venezolanas (7 Monumentos, Nazareno).</p>
+              <span class="card-link">Explorar celebración →</span>
+            </article>
+
+            <article class="card-celebracion card-triduo card-pasion" data-detalle="viernes-santo">
+              <span class="card-fecha">Viernes 26 de marzo · Rojo</span>
+              <h3>F. Viernes Santo</h3>
+              <p>Pasión y Muerte del Señor, adoración de la Santa Cruz y las Siete Palabras.</p>
+              <span class="card-link">Explorar celebración →</span>
+            </article>
+
+            <article class="card-celebracion card-triduo" data-detalle="sabado-santo">
+              <span class="card-fecha">Sábado 27 de marzo · Silencio y Vigilia</span>
+              <h3>G. Sábado Santo</h3>
+              <p>El silencio junto al sepulcro y la solemne Vigilia Pascual nocturna.</p>
+              <span class="card-link">Explorar celebración →</span>
+            </article>
+
+            <article class="card-celebracion card-resurreccion" data-detalle="resurreccion">
+              <span class="card-fecha">Domingo 28 de marzo · Blanco / Dorado</span>
+              <h3>H. Domingo de Resurrección</h3>
+              <p>¡Cristo ha resucitado! El sepulcro vacío y el triunfo de la vida nueva.</p>
+              <span class="card-link">Celebrar la Pascua →</span>
+            </article>
+          </div>
+        </div>
+
+        <div class="barra-transicion">
+          <button class="btn btn-contorno" data-vista="momento1">← Volver al Momento 1: Cuaresma</button>
+          <button class="btn btn-primario" data-vista="portada">Ir a la Portada</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="vista-detalle" class="vista" aria-live="polite">
+      <div class="contenedor" id="contenedor-detalle"></div>
+    </section>
+
+  </main>
+
+  <footer class="pie-pagina">
+    <div class="contenedor pie-contenido">
+      <p class="pie-titulo">DEL DESIERTO A LA RESURRECCIÓN · 2027</p>
+      <p class="pie-sub">Itinerario educativo, bíblico y litúrgico · Calendario Litúrgico Venezolano</p>
+    </div>
+  </footer>
+
+  <script src="datos/calendario.js"></script>
+  <script src="datos/lecturas.js"></script>
+  <script src="datos/viacrucis.js"></script>
+  <script src="js/viacrucis.js"></script>
+  <script src="js/navegacion.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
