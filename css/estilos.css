@@ -350,17 +350,21 @@ main {
   color: var(--marfil);
   border-bottom: 3px solid var(--dorado);
 }
-
 .banner-m1 {
   background-color: var(--morado-profundo);
 }
 
 .banner-m2 {
-  background: linear-gradient(135deg, rgba(36, 30, 46, 0.72) 0%, rgba(113, 63, 67, 0.65) 100%),
+  background: linear-gradient(135deg, rgba(36, 30, 46, 0.42) 0%, rgba(113, 63, 67, 0.35) 100%),
               url('../image_4b62375e.jpg') center 35%/cover no-repeat;
-  padding: 4rem 0;
+  padding: 4.5rem 0;
 }
 
+.banner-m2 h1,
+.banner-m2 p,
+.banner-m2 .etiqueta-fechas {
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.75);
+}
 
 .btn-volver {
   background: none;
