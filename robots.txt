@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://labibliaeducativa.github.io/cuaresma-preparacion/sitemap.xml
