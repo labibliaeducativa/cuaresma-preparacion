@@ -356,8 +356,11 @@ main {
 }
 
 .banner-m2 {
-  background: linear-gradient(135deg, var(--vino) 0%, var(--morado-profundo) 100%);
+  background: linear-gradient(135deg, rgba(36, 30, 46, 0.72) 0%, rgba(113, 63, 67, 0.65) 100%),
+              url('../image_4b62375e.jpg') center 35%/cover no-repeat;
+  padding: 4rem 0;
 }
+
 
 .btn-volver {
   background: none;
