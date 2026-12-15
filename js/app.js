@@ -33,3 +33,37 @@ function abrirDetalleCelebracion(id) {
   `;
   Navegacion.mostrarVista('detalle');
 }
+// Selector de tema de lectura (Clásico -> Dawn -> Noche)
+(function() {
+  const temas = [
+    { id: 'clasico', nombre: 'Clásico' },
+    { id: 'dawn', nombre: 'Dawn' },
+    { id: 'noche', nombre: 'Noche' }
+  ];
+  const btnTema = document.getElementById('btn-tema');
+  let indice = 0;
+
+  function aplicarTema(idx) {
+    const t = temas[idx];
+    if (t.id === 'clasico') {
+      document.documentElement.removeAttribute('data-tema');
+    } else {
+      document.documentElement.setAttribute('data-tema', t.id);
+    }
+    if (btnTema) btnTema.textContent = '🎨 Tema de lectura: ' + t.nombre;
+    localStorage.setItem('tema_lectura_ss27', t.id);
+  }
+
+  const guardado = localStorage.getItem('tema_lectura_ss27');
+  const idxGuardado = temas.findIndex(t => t.id === guardado);
+  if (idxGuardado !== -1) indice = idxGuardado;
+  aplicarTema(indice);
+
+  if (btnTema) {
+    btnTema.addEventListener('click', function() {
+      indice = (indice + 1) % temas.length;
+      aplicarTema(indice);
+    });
+  }
+})();
+
