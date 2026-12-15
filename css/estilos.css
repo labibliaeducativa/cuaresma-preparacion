@@ -17,20 +17,39 @@
 }
 /* Temas alternativos de lectura */
 [data-tema="dawn"] {
-  --marfil: #F6EFE2;
-  --marfil-claro: #FAF4EA;
-  --blanco: #FDF9F1;
-  --texto-oscuro: #3A2E26;
-  --texto-medio: #6B584C;
+  --marfil: #EADBC2;
+  --marfil-claro: #F3E7D3;
+  --blanco: #F8F0E3;
+  --texto-oscuro: #38281E;
+  --texto-medio: #634B3C;
 }
 
 [data-tema="noche"] {
-  --marfil: #17141D;
-  --marfil-claro: #1E1A26;
-  --blanco: #252030;
-  --texto-oscuro: #EFECE6;
-  --texto-medio: #B8B0C2;
+  --marfil: #15121B;
+  --marfil-claro: #1D1926;
+  --blanco: #241F2E;
+  --texto-oscuro: #F2EFE9;
+  --texto-medio: #C2BACD;
 }
+
+[data-tema="noche"] .seccion-titulo,
+[data-tema="noche"] .card-titulo,
+[data-tema="noche"] .bloque-titulo {
+  color: #F5F1E9;
+}
+
+[data-tema="noche"] .banner-m2 h1,
+[data-tema="noche"] .banner-m2 p,
+[data-tema="noche"] .banner-m1 h1,
+[data-tema="noche"] .banner-m1 p,
+[data-tema="noche"] .encabezado-titulo {
+  color: #FFFFFF;
+}
+
+[data-tema="noche"] .card-link {
+  color: var(--dorado-suave);
+}
+
 
 * {
   box-sizing: border-box;
