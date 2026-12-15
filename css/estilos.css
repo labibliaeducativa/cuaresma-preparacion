@@ -15,6 +15,22 @@
   --radio: 12px;
   --transicion: 0.25s ease;
 }
+/* Temas alternativos de lectura */
+[data-tema="dawn"] {
+  --marfil: #F6EFE2;
+  --marfil-claro: #FAF4EA;
+  --blanco: #FDF9F1;
+  --texto-oscuro: #3A2E26;
+  --texto-medio: #6B584C;
+}
+
+[data-tema="noche"] {
+  --marfil: #17141D;
+  --marfil-claro: #1E1A26;
+  --blanco: #252030;
+  --texto-oscuro: #EFECE6;
+  --texto-medio: #B8B0C2;
+}
 
 * {
   box-sizing: border-box;
